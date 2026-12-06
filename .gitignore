@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datasets and checkpoints (download locally, do not commit)
+data/
+*.pt
